@@ -36,4 +36,4 @@ Participating in the hands-on PC assembly session helped bridge theory from **Te
 
 ## 📸 Group Activity Photos
 * [PC Assembly Group Photo](https://github.com/iqbalvy/SECP1513-PC-Assembly-Session/blob/c7ff5eb77419e98a45675ff06d6acc7572864745/photo_2026-11-30_23-01-46.jpg)
-* [Completed PC Setup](./photos/completed_pc_build.jpg)
+* [Completed PC Setup](https://github.com/iqbalvy/SECP1513-PC-Assembly-Session/blob/98f811c62222175c5902662978605ff2863a35cc/photo_2026-11-30_22-44-04.jpg)
