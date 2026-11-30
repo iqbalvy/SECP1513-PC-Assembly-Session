@@ -30,7 +30,6 @@
 ## 💭 Reflection
 Participating in the hands-on PC assembly session helped bridge theory from **Technology and Information System (SECP1513)** with practical hardware experience. Collaborating with my teammates under time constraints and following technician instructions reinforced careful handling, clear division of tasks, and how hardware components work together inside a complete system.
 
-*(Optional: Add what component or step you handled, how the quiz went, and what you would improve next time.)*
 
 ---
 
